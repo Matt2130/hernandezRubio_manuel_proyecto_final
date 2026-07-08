@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&display=swap');
+
+:root {
+  /* Colores del Sistema de Diseño - Torre Fuerte Core */
+  --primary: #1a1a1a;
+  --on-primary: #ffffff;
+  --secondary: #47464f;
+  --surface: #fbf8ff;
+  --on-surface: #1b1b1f;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f4f2fd;
+  --surface-container-high: #e2e1ec;
+  --outline-variant: #c8c5d0;
+  --primary-container: #e6e0f9;
+  --on-primary-container: #1b1b1f;
+
+  /* Tipografía */
+  --font-family: 'Public Sans', sans-serif;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--surface);
+  color: var(--on-surface);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Clases de utilidad personalizadas para compatibilidad con Tailwind */
+.bg-surface { background-color: var(--surface); }
+.bg-surface-container-lowest { background-color: var(--surface-container-lowest); }
+.bg-surface-container-low { background-color: var(--surface-container-low); }
+.bg-primary { background-color: var(--primary); }
+.bg-primary-container { background-color: var(--primary-container); }
+
+.text-primary { color: var(--primary); }
+.text-secondary { color: var(--secondary); }
+.text-on-primary { color: var(--on-primary); }
+.text-on-surface { color: var(--on-surface); }
+.text-on-primary-container { color: var(--on-primary-container); }
+
+.border-outline-variant { border-color: var(--outline-variant); }
+
+.font-headline { font-family: var(--font-family); }
+.font-body { font-family: var(--font-family); }
+
+/* Suavizado de scroll */
+html {
+  scroll-behavior: smooth;
+}
